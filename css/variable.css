@@ -1,0 +1,33 @@
+:root {
+  /* Cores principais */
+  --color-primary: #0b3c5d;       /* Azul marinho profundo */
+  --color-primary-light: #1d6fa5; /* Azul oceano */
+  --color-secondary: #1e7f74;     /* Verde-água do Rio Sergipe */
+  --color-accent: #d9822b;        /* Dourado / pôr do sol em Aracaju */
+
+  /* Neutros */
+  --color-bg: #f8f6f2;            /* Off-white areia suave */
+  --color-surface: #ffffff;       /* Fundo de cards */
+  --color-text: #1c242b;          /* Texto principal */
+  --color-text-muted: #52606d;    /* Texto secundário / legendas */
+  --color-border: #e2dfd8;        /* Bordas sutis */
+
+  /* Tipografia */
+  --font-heading: 'Merriweather', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Espaçamentos */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 3rem;
+  --space-xl: 5rem;
+
+  /* Layout e efeitos */
+  --container-max: 1120px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --shadow-sm: 0 2px 8px rgba(11, 60, 93, 0.08);
+  --shadow-md: 0 8px 24px rgba(11, 60, 93, 0.12);
+  --transition: 0.25s ease;
+}
