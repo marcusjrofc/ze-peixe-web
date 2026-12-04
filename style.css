@@ -1,0 +1,96 @@
+#timeline {
+  /* Variáveis locais (só valem dentro desta seção) */
+  --tl-agua: #0e4d64;
+  --tl-agua-clara: #3d8fa8;
+  --tl-areia: #f2ead8;
+  --tl-texto: #26323a;
+  --tl-branco: #ffffff;
+
+  background: var(--tl-areia);
+  color: var(--tl-texto);
+  font-family: "Inter", system-ui, sans-serif;
+  padding: 4rem 1.25rem;
+}
+
+#timeline .container {
+  max-width: 44rem;   /* ~70 caracteres por linha */
+  margin: 0 auto;
+  text-align: left;
+}
+
+/* Título da seção */
+#timeline .section-title {
+  font-family: "Merriweather", Georgia, serif;
+  font-weight: 900;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  line-height: 1.2;
+  color: var(--tl-agua);
+  text-align: center;
+  margin: 0 0 2.5rem;
+}
+
+/* Texto corrido */
+#timeline p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  margin: 0 0 1rem;
+}
+
+/* Esconde parágrafos vazios que o navegador cria por causa de <p><h3> */
+#timeline p:empty {
+  display: none;
+}
+
+/* Parágrafo de abertura */
+#timeline .container > p:first-of-type {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 3rem;
+  background: var(--tl-branco);
+  border-left: 5px solid var(--tl-agua);
+  border-radius: 0 12px 12px 0;
+  box-shadow: 0 2px 12px rgba(14, 77, 100, 0.08);
+}
+
+/* Subtítulos (h2 e h3 dentro do container, exceto o título da seção) */
+#timeline .container h2:not(.section-title),
+#timeline .container h3 {
+  font-family: "Merriweather", Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(1.25rem, 3vw, 1.6rem);
+  line-height: 1.3;
+  color: var(--tl-agua);
+  margin: 3rem 0 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--tl-agua-clara);
+}
+
+/* Itens com "•": a 2ª linha alinha com o texto, não com a bolinha */
+#timeline .container p:not(:first-of-type) {
+  padding-left: 1.1rem;
+  text-indent: -1.1rem;
+}
+
+/* ---------- Desktop ---------- */
+@media (min-width: 768px) {
+  #timeline {
+    padding: 6rem 2rem;
+  }
+
+  #timeline p {
+    font-size: 1.1rem;
+  }
+}
+
+/* ---------- Mobile pequeno ---------- */
+@media (max-width: 480px) {
+  #timeline {
+    padding: 3rem 1rem;
+  }
+
+  #timeline .container > p:first-of-type {
+    padding: 1.1rem 1.25rem;
+    font-size: 1.1rem;
+  }
+}
