@@ -1,208 +1,219 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Homenagem ao legado de Zé Peixe, lendário prático do Rio Sergipe e ícone cultural de Aracaju." />
-  <title>Zé Peixe — O Prático Lendário do Rio Sergipe</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Legado Zé Peixe — O Prático Lendário do Rio Sergipe</title>
+  <!-- Fontes do Google -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Inter:wght@400;600;700&display=swap"
+    rel="stylesheet" />
 
-  <!-- Fontes (Google Fonts) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
 
-  <!-- CSS Base (Marcus) -->
-  <link rel="stylesheet" href="./css/reset.css" />
-  <link rel="stylesheet" href="./css/variables.css" />
-  <link rel="stylesheet" href="./css/global.css" />
-
-  <!-- CSS por Seção -->
-  <link rel="stylesheet" href="./css/sections/header.css" />
-  <link rel="stylesheet" href="./css/sections/hero.css" />
-  <link rel="stylesheet" href="./css/sections/biografia.css" />
-  <link rel="stylesheet" href="./css/sections/timeline.css" />
-  <link rel="stylesheet" href="./css/sections/galeria.css" />
-  <link rel="stylesheet" href="./css/sections/curiosidades.css" />
-  <link rel="stylesheet" href="./css/sections/footer.css" />
+  <!-- CSS próprio -->
+  <link rel="stylesheet" href="./css/style.css" />
 </head>
+
 <body>
+  <!-- Cabeçalho - menu -->
+  <header class="sticky-top site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark py-3">
+      <div class="container">
+        <a href="#hero" class="navbar-brand logo">Legado <span>Zé Peixe</span></a>
 
-  <!-- ================= HEADER / NAVBAR (SERGIO) ================= -->
-  <header id="header" class="header">
-    <div class="container">
-      <a href="#hero" class="logo">Legado <span>Zé Peixe</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+          aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
 
-      <button class="menu-toggle" aria-label="Abrir menu" id="menu-btn">
-        ☰
-      </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto gap-lg-3">
+            <li class="nav-item">
+              <a href="#biografia" class="nav-link">Biografia</a>
+            </li>
+            <li class="nav-item">
+              <a href="#linha-do-tempo" class="nav-link">Linha do Tempo</a>
+            </li>
+            <li class="nav-item">
+              <a href="#curiosidades" class="nav-link">Curiosidades</a>
+            </li>
+            <li class="nav-item">
+              <a href="#galeria" class="nav-link">Galeria</a>
+            </li>
 
-      <nav class="nav" id="nav-menu">
-        <ul>
-          <li><a href="#biografia">Biografia</a></li>
-          <li><a href="#timeline">Linha do Tempo</a></li>
-          <li><a href="#curiosidades">Curiosidades</a></li>
-          <li><a href="#galeria">Galeria</a></li>
-        </ul>
-      </nav>
-    </div>
+          </ul>
+        </div>
+      </div>
+    </nav>
   </header>
-  <!-- ================= FIM HEADER ================= -->
-
+  ]
   <main>
-
-    <!-- ================= HERO SECTION (SERGIO / MICHAEL - IMAGEM) ================= -->
-    <section id="hero" class="hero">
-      <div class="container hero-content">
-        <span class="hero-tag">Patrimônio Cultural de Sergipe</span>
-        <h1>José Martins Ribeiro Nunes</h1>
-        <p>O lendário prático do Rio Sergipe que guiava grandes embarcações e voltava a nado para casa.</p>
-        <a href="#biografia" class="btn-primary">Conhecer sua história</a>
-      </div>
-    </section>
-    <!-- ================= FIM HERO ================= -->
-
-    <!-- ================= BIOGRAFIA (SERGIO / ALEXANDRE - TEXTO) ================= -->
-    <section id="biografia" class="section biografia">
-      <div class="container biografia-grid">
-        <div class="biografia-img">
-          <img src="./assets/images/ze-peixe.jpg" alt="Retrato de Zé Peixe no Rio Sergipe" />
-        </div>
-
-        <div class="biografia-texto">
-          <h2>Quem foi Zé Peixe?</h2>
-          <p>Nascido em Aracaju em 5 de janeiro de 1927, José Martins Ribeiro Nunes ingressou na praticagem da Capitania dos Portos aos 20 anos. Sua missão era guiar grandes navios com segurança pela barra do Rio Sergipe.</p>
-          <p>Ficou mundialmente conhecido por dispensar lanchas de apoio: após conduzir as embarcações até alto-mar, amarrava suas roupas na bermuda, saltava do convés e nadava quilômetros de volta até a praia.</p>
-
-          <blockquote class="biografia-citacao">
-            "O mar é a minha casa, a água salgada é o que me mantém vivo."
-          </blockquote>
-        </div>
-      </div>
-    </section>
-    <!-- ================= FIM BIOGRAFIA ================= -->
-
-    <!-- ================= LINHA DO TEMPO (DENNIVER) ================= -->
-    <section id="timeline" class="section timeline">
+    <!-- Hero -->
+    <section id="hero" class="hero d-flex align-items-center text-white text-center">
       <div class="container">
-        <h2 class="section-title">Linha do Tempo (1927 – 2012)</h2>
-        <!-- Denniver: marcos históricos alternados no desktop e vertical no mobile -->
-                 </div>
+        <span class="hero-tag mb-3">1927 – 2012 • Aracaju, Sergipe</span>
+        <h1 class="display-4 fw-bold mb-3">Zé Peixe: O Prático Lendário</h1>
+        <p class="lead mx-auto mb-4">Conheça a história de José Martins Ribeiro Nunes, ícone da praticagem sergipana e
+          patrimônio cultural do Rio Sergipe.</p>
+        <a href="#biografia" class="btn btn-accent btn-lg fw-bold px-4">Conhecer a História</a>
+      </div>
     </section>
-    <!-- ================= FIM LINHA DO TEMPO ================= -->
 
-    <!-- ================= CURIOSIDADES (ALEXANDRE / MARCUS - BASE CSS) ================= -->
-    <section id="curiosidades" class="section curiosidades">
-      <div class="container">
-        <h2 class="section-title">Curiosidades e Frases</h2>
-        <div class="cards-grid">
-          <!-- Alexandre: replique o bloco <article class="card"> abaixo para cada curiosidade -->
-          <article class="card">
-            <h3 class="card-title">Título da Curiosidade</h3>
-            <p class="card-text">Texto curto e revisado sobre o fato histórico.</p>
-          </article>
+    <!-- Biografia -->
+    <section id="biografia" class="py-5">
+      <div class="container py-3">
+        <div class="row allign-items-center g-4">
+          <div class="col-lg-5">
+            <img src="./assets/images/ze-peixe-retrato.jpg" alt="Retrato de Zé Peixe"
+              class="img-fluid rounded shadow-sm w-100 biografia-img" />
+          </div>
+          <div class="col-lg-7">
+            <h2 class="section-title text-start">Quem foi Zé Peixe?</h2>
+            <p>José Martins Ribeiro Nunes, conhecido como Zé Peixe, dedicou a vida a guiar navios com segurança pela
+              barra do Rio Sergipe. Tornou-se famoso no mundo inteiro pelo seu jeito único de trabalhar: saltava no mar
+              e nadava de volta até a margem após concluir a manobra.</p>
+            <blockquote class="biografia-citacao mt-4">
+              "O rio é a minha casa; é nas águas do Sergipe que encontro paz e liberdade."
+            </blockquote>
+          </div>
         </div>
       </div>
     </section>
-    <!-- ================= FIM CURIOSIDADES ================= -->
 
-  <!-- ================= GALERIA & LEGADO (DENNIVER / MICHAEL - FOTOS E ALT) ================= -->
-<section id="galeria" class="section galeria">
-  <div class="container">
-    <h2 class="section-title">Galeria e Legado</h2>
+    <!-- Linha do Tempo -->
+    <section id="linha-do-tempo" class="py-5 bg-section-alt">
+      <div class="container py-3">
+        <h2 class="section-title text-center">Linha do Tempo</h2>
 
-    <div class="galeria-grid">
+        <div class="timeline mx-auto">
+          <span class="badge timeline-year">1927</span>
+          <div class="card border-0 shadow-sm mt-2">
+            <div class="card-body">
+              <h3 class="h5">Nascimento em Aracaju</h3>
+              <p class="text-muted mb-0">Nasce José Martins Ribeiro Nunes, que desde cedo desenvolveu forte ligação com
+                as águas do Rio Sergipe.</p>
+            </div>
+          </div>
 
-      <!-- 1. Retrato -->
-      <figure class="galeria-item">
-        <img 
-          src="./assets/images/ze-peixe-retrato.jpg" 
-          alt="Retrato de Zé Peixe, prático lendário de Aracaju, sentado em uma embarcação, com expressão serena e olhar direcionado ao horizonte do mar"
-          loading="lazy"
-          width="600"
-          height="800"
-        >
-        <figcaption>Retrato de Zé Peixe</figcaption>
-      </figure>
 
-      <!-- 2. Pulando da embarcação -->
-      <figure class="galeria-item">
-        <img 
-          src="./assets/images/ze-peixe-pulando.jpg" 
-          alt="Zé Peixe saltando com um movimento conhecido como ponta, para o Rio Sergipe, após conduzir a embarcação ao encontro do mar"
-          loading="lazy"
-        >
-        <figcaption>O famoso salto do prático</figcaption>
-      </figure>
+          <div class="timeline-item">
+            <span class="badge timeline-year">1947</span>
+            <div class="card border-0 shadow-sm mt-2">
+              <div class="card-body">
+                <h3 class="h5">Início na Praticagem</h3>
+                <p class="text-muted mb-0">Começa a atuar como prático da barra, guiando embarcações nacionais e
+                  estrangeiras com precisão.</p>
+              </div>
+            </div>
+          </div>
 
-      <!-- 3. Estátua no Espaço Zé Peixe -->
-      <figure class="galeria-item">
-        <img 
-          src="./assets/images/ze-peixe-estatua-museu.jpg" 
-          alt="Estátua do Zé no Espaço Zé Peixe, representando o momento de preparação para o mergulho"
-          loading="lazy"
-        >
-        <figcaption>Estátua no Espaço Zé Peixe</figcaption>
-      </figure>
+          <div class="timeline-item">
+            <span class="badge timeline-year">2012</span>
+            <div class="card border-0 shadow-sm mt-2">
+              <div class="card-body">
+                <h3 class="h5">Legado Eterno</h3>
+                <p class="text-muted mb-0">Falece aos 85 anos, deixando o seu nome eternizado na história e na cultura
+                  sergipana.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-      <!-- 4. Estátua às margens do rio -->
-      <figure class="galeria-item">
-        <img 
-          src="./assets/images/ze-peixe-estatua-rio.jpg" 
-          alt="Estátua de Zé Peixe localizada às margens do Rio Sergipe em Aracaju, dentro do Espaço Zé Peixe"
-          loading="lazy"
-        >
-        <figcaption>Estátua às margens do Rio Sergipe</figcaption>
-      </figure>
+    <!-- Curiosidades -->
+    <section id="curiosidades" class="py-5">
+      <div class="container py-3">
+        <h2 class="section-title text-center">Curiosidades</h2>
 
-      <!-- 5. Rio Sergipe -->
-      <figure class="galeria-item">
-        <img 
-          src="./assets/images/ze-peixe-rio.jpg" 
-          alt="Zé Peixe com vista de fundo do Rio Sergipe em Aracaju, cenário onde ele realizava seu trabalho diário de praticagem"
-          loading="lazy"
-        >
-        <figcaption>Rio Sergipe – cenário do legado</figcaption>
-      </figure>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 curiosity-card">
+              <div class="card-body">
+                <span class="badge curiosity-badge mb-2">Marca Registrada</span>
+                <h3 class="card-title h5">O Salto no Rio</h3>
+                <p class="text-muted mb-0">Em vez de voltar de lancha, Zé Peixe pulava do navio e regressava a nado até
+                  a praia.</p>
+              </div>
+            </div>
+          </div>
 
-      <!-- 6. Barco -->
-      <figure class="galeria-item">
-        <img 
-          src="./assets/images/ze-peixe-barco.jpg" 
-          alt="Zé Peixe no barco no Rio Sergipe, relacionado ao seu trabalho de praticagem"
-          loading="lazy"
-        >
-        <figcaption>Embarcação no Rio Sergipe</figcaption>
-      </figure>
+          <div class="col-md-4">
+            <div class="card h-100 curiosity-card">
+              <div class="card-body">
+                <span class="badge curiosity-badge mb-2">Reconhecimento</span>
+                <h3 class="card-title h5">Fama Internacional</h3>
+                <p class="text-muted mb-0">Comandantes de vários países impressionavam-se com o domínio que ele tinha
+                  das correntes locais.</p>
+              </div>
+            </div>
+          </div>
 
-      <!-- 7. Veleiro -->
-      <figure class="galeria-item">
-        <img 
-          src="./assets/images/ze-peixe-veleiro.jpg" 
-          alt="Zé Peixe navegando no veleiro, representando as embarcações que ele guiava para dentro e fora da barra de Aracaju"
-          loading="lazy"
-        >
-        <figcaption>Veleiro na região portuária</figcaption>
-      </figure>
 
-    </div>
-  </div>
-</section>
-<!-- ================= FIM GALERIA ================= -->
+          <div class="col-md-4">
+            <div class="card h-100 curiosity-card">
+              <div class="card-body">
+                <span class="badge curiosity-badge mb-2">Homenagem</span>
+                <h3 class="card-title h5">Patrimônio Cultural</h3>
+                <p class="text-muted mb-0">A sua memória está preservada em estátuas, documentários e no Centro de
+                  Memória de Aracaju.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
 
+    <!-- Galeria -->
+    <section id="galeria" class="py-5 bg-section-alt">
+      <div class="container py-3">
+        <h2 class="section-title text-center">Galeria</h2>
+
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm overflow-hidden">
+              <img src="./assets/images/ze-peixe-retrato.jpg" alt="Zé Peixe no porto" class="galeria-img" />
+              <div class="card-body">
+                <p class="card-text small text-muted mb-0">Retrato histórico no Rio Sergipe.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm overflow-hidden">
+              <img src="./assets/images/ze-peixe-rio.jpg" alt="Águas do Rio Sergipe" class="galeria-img" />
+              <div class="card-body">
+                <p class="card-text small text-muted mb-0">Vista da barra onde conduzia navios.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm overflow-hidden">
+              <img src="./assets/images/ze-peixe-retrato.jpg" alt="Homenagem a Zé Peixe" class="galeria-img" />
+              <div class="card-body">
+                <p class="card-text small text-muted mb-0">Memória viva na cultura de Aracaju.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- ================= FOOTER (SERGIO) ================= -->
-  <footer id="footer" class="footer">
-    <div class="container footer-content">
-      <p><strong>Legado Zé Peixe</strong> — Homenagem ao maior símbolo da praticagem sergipana (1927–2012).</p>
-      <p class="footer-credits">Projeto desenvolvido pela equipe • Aracaju, SE</p>
+  <!-- Rodape -->
+  <footer class="site-footer text-white py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0 small">Legado Zé Peixe — Homenagem ao Prático do Rio Sergipe.</p>
+      <a href="#hero" class="text-warning text-decoration-none small">Voltar ao topo ↑</a>
     </div>
   </footer>
-  <!-- ================= FIM FOOTER ================= -->
 
-  <!-- Scripts -->
-  <script src="./js/menu.js" defer></script>
-  <script src="./js/galeria-modal.js" defer></script>
-  <script src="./js/main.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
