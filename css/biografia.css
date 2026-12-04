@@ -1,0 +1,52 @@
+.biografia {
+  padding: 80px 20px;
+  background-color: #ffffff;
+  color: #1e293b;
+}
+
+.biografia-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.biografia-img img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  object-fit: cover;
+  background-color: #cbd5e1;
+  min-height: 280px;
+}
+
+.biografia-texto h2 {
+  font-size: 2.2rem;
+  color: #0a2540;
+  margin-bottom: 20px;
+}
+
+.biografia-texto p {
+  line-height: 1.7;
+  margin-bottom: 16px;
+  font-size: 1.05rem;
+}
+
+.biografia-citacao {
+  margin-top: 24px;
+  padding: 16px 20px;
+  border-left: 4px solid #eab308;
+  background-color: #f1f5f9;
+  font-style: italic;
+  font-weight: 500;
+  color: #0a2540;
+}
+
+@media (max-width: 768px) {
+  .biografia-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}

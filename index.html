@@ -29,7 +29,22 @@
 
   <!-- ================= HEADER / NAVBAR (SERGIO) ================= -->
   <header id="header" class="header">
-    <!-- Sergio: logo/título, links âncora e botão menu mobile -->
+    <div class="container">
+      <a href="#hero" class="logo">Legado <span>Zé Peixe</span></a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" id="menu-btn">
+        ☰
+      </button>
+
+      <nav class="nav" id="nav-menu">
+        <ul>
+          <li><a href="#biografia">Biografia</a></li>
+          <li><a href="#timeline">Linha do Tempo</a></li>
+          <li><a href="#curiosidades">Curiosidades</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
   <!-- ================= FIM HEADER ================= -->
 
@@ -37,15 +52,31 @@
 
     <!-- ================= HERO SECTION (SERGIO / MICHAEL - IMAGEM) ================= -->
     <section id="hero" class="hero">
-      <!-- Sergio: layout do banner, título, subtítulo e botão CTA -->
+      <div class="container hero-content">
+        <span class="hero-tag">Patrimônio Cultural de Sergipe</span>
+        <h1>José Martins Ribeiro Nunes</h1>
+        <p>O lendário prático do Rio Sergipe que guiava grandes embarcações e voltava a nado para casa.</p>
+        <a href="#biografia" class="btn-primary">Conhecer sua história</a>
+      </div>
     </section>
     <!-- ================= FIM HERO ================= -->
 
     <!-- ================= BIOGRAFIA (SERGIO / ALEXANDRE - TEXTO) ================= -->
     <section id="biografia" class="section biografia">
-      <div class="container">
-        <h2 class="section-title">Quem foi Zé Peixe</h2>
-        <!-- Sergio: estrutura texto + foto | Alexandre: texto revisado -->
+      <div class="container biografia-grid">
+        <div class="biografia-img">
+          <img src="./assets/images/ze-peixe.jpg" alt="Retrato de Zé Peixe no Rio Sergipe" />
+        </div>
+
+        <div class="biografia-texto">
+          <h2>Quem foi Zé Peixe?</h2>
+          <p>Nascido em Aracaju em 5 de janeiro de 1927, José Martins Ribeiro Nunes ingressou na praticagem da Capitania dos Portos aos 20 anos. Sua missão era guiar grandes navios com segurança pela barra do Rio Sergipe.</p>
+          <p>Ficou mundialmente conhecido por dispensar lanchas de apoio: após conduzir as embarcações até alto-mar, amarrava suas roupas na bermuda, saltava do convés e nadava quilômetros de volta até a praia.</p>
+
+          <blockquote class="biografia-citacao">
+            "O mar é a minha casa, a água salgada é o que me mantém vivo."
+          </blockquote>
+        </div>
       </div>
     </section>
     <!-- ================= FIM BIOGRAFIA ================= -->
@@ -87,8 +118,9 @@
 
   <!-- ================= FOOTER (SERGIO) ================= -->
   <footer id="footer" class="footer">
-    <div class="container">
-      <!-- Sergio: créditos da equipe, fontes históricas e links rápidos -->
+    <div class="container footer-content">
+      <p><strong>Legado Zé Peixe</strong> — Homenagem ao maior símbolo da praticagem sergipana (1927–2012).</p>
+      <p class="footer-credits">Projeto desenvolvido pela equipe • Aracaju, SE</p>
     </div>
   </footer>
   <!-- ================= FIM FOOTER ================= -->
