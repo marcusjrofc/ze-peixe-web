@@ -5,65 +5,67 @@
   --bg-alt: #f1f5f9;
 }
 
-html{
+html {
   scroll-behavior: smooth;
+  scroll-padding-top: 74px;
 }
 
-body{
+body {
   font-family: "Inter", sans-serif;
   background-color: #f8fafc;
   color: #1e293b;
 }
 
-h1,h2,h3,.logo{
-  font-family: "Merrinweather",serif;
+h1, h2, h3, .logo {
+  font-family: "Merriweather", serif;
 }
 
-/* Cabeçalho e Rodape */
-.site-header,.site-footer{
+/* Cabeçalho e Rodapé */
+.site-header,
+.site-footer {
   background-color: var(--primary);
 }
 
-.logo{
+.logo {
   font-weight: 900;
 }
 
-.logo span{
+.logo span {
   color: var(--accent);
 }
 
-/* Titulos e fundo alternado */
-.bg-section-alt{
+/* Títulos e fundo alternado */
+.bg-section-alt {
   background-color: var(--bg-alt);
 }
 
-.section-title{
+.section-title {
   color: var(--primary);
   font-weight: 900;
   margin-bottom: 2rem;
 }
 
 /* Botão dourado sobre o .btn do Bootstrap */
-.btn-accent{
+.btn-accent {
   background-color: var(--accent);
   color: var(--primary);
   border: none;
 }
 
-.btn-accent:hover{
+.btn-accent:hover {
   background-color: var(--accent-hover);
   color: var(--primary);
 }
 
 /* Hero */
-.hero{
+.hero {
   min-height: 70vh;
   background:
     linear-gradient(rgba(10, 37, 64, 0.85), rgba(10, 37, 64, 0.9)),
     url("../assets/images/ze-peixe-rio.jpg") center / cover no-repeat;
 }
 
-.hero-tag{
+.hero-tag {
   display: inline-block;
   padding: 0.35rem 1rem;
   border-radius: 999px;
@@ -74,12 +76,12 @@ h1,h2,h3,.logo{
 }
 
 /* Biografia */
-biografia-img{
+.biografia-img {
   max-height: 460px;
   object-fit: cover;
 }
 
-.biografia-citacao{
+.biografia-citacao {
   padding: 1rem 1.25rem;
   border-left: 4px solid var(--accent);
   background-color: var(--bg-alt);
